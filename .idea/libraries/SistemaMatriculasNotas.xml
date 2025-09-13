@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="SistemaMatriculasNotas">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/SistemaMatriculasNotas.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

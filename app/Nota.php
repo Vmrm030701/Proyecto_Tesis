@@ -1,0 +1,13 @@
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Nota extends Model
+{
+    protected $table="notas";
+    protected $primaryKey="idnota";
+    protected $fillable = ['nota','idmatricula','idcapacidadcurso','idunidad'];
+	public $timestamps=false;
+}
